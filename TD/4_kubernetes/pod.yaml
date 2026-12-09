@@ -4,7 +4,7 @@ metadata:
   name: td4
 spec:
   containers:
-  - image: europe-west1-docker.pkg.dev/polytech-dijon/polytech-dijon/kuard:blue
+  - image: europe-west1-docker.pkg.dev/polytech-dijon/polytech-dijon/frontend-2026:arthur-normand
     name: td4
     ports:
     - containerPort: 8080

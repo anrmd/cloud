@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compteur</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 32rem;
+      margin: 3rem auto;
+      padding: 0 1rem;
+      color: #1f2328;
+      background: #f6f7f9;
+    }
+    code {
+      background: #e8eaee;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+    }
+    .compteur {
+      margin-top: 1.5rem;
+      padding: 1.5rem;
+      text-align: center;
+      background: #fff;
+      border: 1px solid #d8dbe0;
+      border-radius: 8px;
+    }
+    .compteur h2 {
+      margin: 0;
+      font-size: 1rem;
+      color: #59636e;
+    }
+    #valeur {
+      margin: 0.5rem 0 1rem;
+      font-size: 3rem;
+      font-weight: 600;
+    }
+    button {
+      margin: 0 0.25rem;
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      background: #fff;
+      border: 1px solid #c4c8cf;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover { background: #eef0f3; }
+    button:disabled { opacity: 0.5; cursor: wait; }
+    #status { min-height: 1.5em; margin: 1rem 0 0; }
+    .ok { color: #1a7f37; }
+    .erreur { color: #cf222e; }
+  </style>
+</head>
+<body>
+  <h1>Mini-app compteur</h1>
+  <p>Routes disponibles sur le backend Flask :</p>
+  <ul>
+    <li><code>GET /cpt</code> : lire la valeur du compteur</li>
+    <li><code>GET /incr</code> : ajouter 1</li>
+    <li><code>GET /decr</code> : retirer 1</li>
+  </ul>
+
+  <section class="compteur">
+    <h2>Compteur</h2>
+    <div id="valeur">–</div>
+    <button id="btn-decr">−1</button>
+    <button id="btn-incr">+1</button>
+    <button id="btn-rafraichir">Rafraîchir</button>
+    <p id="status" role="status"></p>
+  </section>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
